@@ -1,0 +1,17 @@
+==================================================
+Name: Ruchika Sharma | Roll No: [YOUR_ROLL_NO] | Section: [YOUR_SECTION]
+Date: Fri Dec  4 11:39:55 UTC 2026
+==================================================
+--- CPU Model & Cores ---
+CPU(s):                                  12
+Model name:                              Intel(R) Core(TM) 5 120U
+Core(s) per socket:                      6
+--- Memory Usage (Total & Used) ---
+Total: 7.6Gi | Used: 515Mi | Free: 7.1Gi
+--- Top 3 Processes by CPU ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.4  0.1  24592 15524 ?        Ss   11:35   0:01 /sbin/init
+root          90  0.1  0.1  34816 12016 ?        Ss   11:35   0:00 /usr/lib/systemd/systemd-udevd
+root         161  0.1  0.3  44112 29768 ?        Ss   11:35   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+==================================================
+Report generated successfully.
